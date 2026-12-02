@@ -28,7 +28,7 @@ const { mutateAsync: toggleMutation, isPending: togglePending } = useMutation({
 
 <template>
     <teleport :to="el">
-        <a class="tag-list-wiki" href="#" style="padding-right: 2px" @click.prevent="toggleMutation()">
+        <a class="tag-list-inc" href="#" style="padding-right: 2px" @click.prevent="toggleMutation()">
             <template v-if="loading"/>
             <template v-else-if="togglePending">@w@</template>
             <template v-else-if="isSubscribed">XwX</template>
