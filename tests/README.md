@@ -2,9 +2,9 @@
 
 ## Commands
 
-- `pnpm test` — unit + headless e2e
-- `pnpm test:unit` — vitest only (`vitest run`)
-- `pnpm test:e2e` — Playwright only (spawns its own web server)
+- `bun test` — unit + headless e2e
+- `bun test:unit` — vitest only (`vitest run`)
+- `bun test:e2e` — Playwright only (spawns its own web server)
 
 ## Unit (`tests/unit`, vitest + jsdom)
 
@@ -120,7 +120,7 @@ another project on this machine).
 
 ## Real-conditions Firefox coupling (`tests/e2e-firefox`, Playwright)
 
-`pnpm test:e2e:firefox` builds + zips both extensions, sideloads them as
+`bun test:e2e:firefox` builds + zips both extensions, sideloads them as
 temporary add-ons in Playwright Firefox (via about:debugging, bypassing
 web-ext run's single-`--source-dir` limit — mozilla/web-ext#1107), and
 drives the real UI against a fake gallery + fake channel-helper API on

@@ -2,6 +2,6 @@
 
 source .env
 
-pnpm sign \
+bun sign \
     -k $AMO_KEY \
     -s $AMO_SECRET

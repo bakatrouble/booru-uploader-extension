@@ -1,5 +1,5 @@
 // JPEG encoder worker source. Compiled to public/encode-worker.js by
-// `pnpm build:worker` (runs automatically before dev/build/typecheck).
+// `bun build:worker` (runs automatically before dev/build/typecheck).
 // The output is gitignored build glue; this file is the source of truth.
 //
 // Receives an ImageBitmap plus target dimensions, paints it onto an

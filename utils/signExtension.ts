@@ -228,7 +228,7 @@ class SignCommand extends Command {
         const checkZips = () => existsSync(extensionZip);
         if (!checkZips()) {
             console.log('Zipping extension...');
-            shellJS.exec('pnpm run zip:firefox');
+            shellJS.exec('bun zip:firefox');
         } else {
             console.log('Already zipped');
         }
@@ -250,7 +250,7 @@ class SignCommand extends Command {
 }
 
 const options: Partial<CliOptions> = {
-    binaryName: 'pnpm sign',
+    binaryName: 'bun sign',
 };
 
 await runExit(options, SignCommand);

@@ -91,7 +91,7 @@ const resolveWorkerUrl = async (): Promise<string> => {
     }
     if (!response.ok) {
         throw new Error(
-            `JPEG worker script not found in the built extension (HTTP ${response.status} for ${url}); rebuild with \`pnpm build\``,
+            `JPEG worker script not found in the built extension (HTTP ${response.status} for ${url}); rebuild with \`bun build\``,
         );
     }
     return url;

@@ -11,7 +11,7 @@ export default defineConfig({
     },
     webServer: {
         command:
-            'pnpm exec vite serve tests/e2e/harness --port 5200 --strictPort --host 127.0.0.1',
+            'bunx vite serve tests/e2e/harness --port 5200 --strictPort --host 127.0.0.1',
         url: 'http://127.0.0.1:5200',
         reuseExistingServer: !process.env.CI,
         timeout: 60_000,

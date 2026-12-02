@@ -5,6 +5,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+bun-debug.log*
 lerna-debug.log*
 
 node_modules
@@ -29,6 +30,6 @@ web-ext.config.ts
 
 test-results/
 
-# Built JPEG encoder worker (see pnpm build:worker); the TS source in
+# Built JPEG encoder worker (see bun run build:worker); the TS source in
 # workers/ is the source of truth.
 public/encode-worker.js

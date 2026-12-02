@@ -33,7 +33,7 @@
     "overrides": [
         {
             "includes": [
-                "pnpm-lock.yaml",
+                "bun.lock",
                 "assets/tailwind.css",
                 "public/**",
                 "tests/e2e/harness/harness.css",
